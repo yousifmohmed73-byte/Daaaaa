@@ -1,8 +1,8 @@
 'use client';
-import { useState } from 'react';
+import { Suspense, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
 
-export default function NewResearch() {
+function NewResearchContent() {
   const params = useSearchParams();
   const subject = params.get('subject') || '';
   const topic = params.get('topic') || '';
@@ -122,5 +122,13 @@ export default function NewResearch() {
         </div>
       )}
     </div>
+  );
+}
+
+export default function NewResearch() {
+  return (
+    <Suspense fallback={<div className="text-center p-10">جاري التحميل...</div>}>
+      <NewResearchContent />
+    </Suspense>
   );
 }
