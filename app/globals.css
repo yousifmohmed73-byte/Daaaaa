@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Cairo', sans-serif;
+  background: #0A0A0A;
+  color: #FAF7F2;
+}
+.gold-text { color: #D4AF37; }
+.crimson-bg { background: linear-gradient(135deg, #8B0000, #DC143C); }
+.glass { background: rgba(26,26,26,0.8); border: 1px solid rgba(212,175,55,0.25); backdrop-filter: blur(10px); }
+.btn-gold { background: linear-gradient(135deg, #D4AF37, #F5E6C8); color: #0A0A0A; font-weight: 700; }
+.btn-red { background: linear-gradient(135deg, #8B0000, #DC143C); color: #FAF7F2; font-weight: 700; }
